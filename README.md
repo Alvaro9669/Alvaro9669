@@ -2,9 +2,9 @@
 
 ## 🚀 Sobre mí
 
-Soy estudiante de **Ingeniería en Computación** en la **UAM Cuajimalpa**, con una profunda pasión por el desarrollo de software y la tecnología. Me encanta explorar y dominar nuevos lenguajes de programación, siempre buscando expandir mis habilidades técnicas.
+Soy estudiante de **Ingeniería en Computación** en la **UAM Cuajimalpa**, con una pasión por el desarrollo de software y la tecnología. Me encanta explorar y dominar nuevos lenguajes de programación, siempre buscando expandir mis habilidades técnicas.
 
-Creo firmemente en el aprendizaje práctico: cada proyecto, sin importar su tamaño, es una oportunidad para crecer como desarrollador y enfrentar nuevos desafíos. Mi enfoque está en crear soluciones efectivas mientras perfecciono mi craft en el proceso. 
+Creo firmemente en el aprendizaje práctico: cada proyecto, sin importar su tamaño, es una oportunidad para crecer como desarrollador y enfrentar nuevos desafíos. Mi enfoque está en crear soluciones efectivas mientras perfecciono mis habilidades en el proceso. 
 
 ## 💻 Tecnologías y Herramientas
 
@@ -29,13 +29,7 @@ Creo firmemente en el aprendizaje práctico: cada proyecto, sin importar su tama
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alvaro9669&theme=tokyonight" alt="GitHub Streak"/>
 </div>
 
-## 🏆 Trofeos de GitHub
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Alvaro9669&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies"/>
-</div>
-
-## 🌟 Proyectos Destacados
+##  Proyectos Destacados
 
 
 - 🔭 Actualmente trabajando en proyectos personales relacionados a bots de discord
