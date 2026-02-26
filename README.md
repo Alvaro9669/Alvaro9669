@@ -29,7 +29,13 @@ Creo firmemente en el aprendizaje práctico: cada proyecto, sin importar su tama
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alvaro9669&theme=tokyonight" alt="GitHub Streak"/>
 </div>
 
-##  Proyectos Destacados
+## 🏆 Trofeos de GitHub
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Alvaro9669&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies"/>
+</div>
+
+## 🌟 Proyectos Destacados
 
 
 - 🔭 Actualmente trabajando en proyectos personales relacionados a bots de discord
@@ -41,11 +47,4 @@ Creo firmemente en el aprendizaje práctico: cada proyecto, sin importar su tama
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alvaro9669)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/alvaro-arturo-ramírez-arriaga-4a7b9b1bb)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](ramirezarriaga@gmail.com)
-
-## 📈 Visitantes
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Alvaro9669&color=blueviolet&style=flat-square&label=Visitantes+del+perfil" alt="Profile views"/>
-</div>
-
 
